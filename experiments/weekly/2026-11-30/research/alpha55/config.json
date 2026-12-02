@@ -1,0 +1,17 @@
+{
+  "week": "2026-11-30",
+  "signal_date": "2026-11-27",
+  "reported_on": "2026-12-02",
+  "download_start": "2025-07-01",
+  "universe": "experiments/weekly/2026-11-30/research/alpha55/universe.csv",
+  "universe_basis": "Nov 6 archived S&P 500 pool; Nov 4 OKTA/KVUE update included. Official Nov 23 SN/AES change effective Dec 2, after this signal, so not applied.",
+  "previous_selection": "experiments/weekly/2026-11-23/selected.csv",
+  "weights": {
+    "RSTR": 0.2,
+    "HALPHA": 0.55,
+    "RESIDUAL_VOL": -0.15,
+    "HBETA": -0.05,
+    "PEER21": 0.05
+  },
+  "output": "outputs/weekly/2026-11-30/alpha55"
+}

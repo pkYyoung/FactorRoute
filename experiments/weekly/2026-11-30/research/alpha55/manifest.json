@@ -1,0 +1,31 @@
+{
+  "computed_utc": "2026-12-02T12:11:28.540746+00:00",
+  "source": "Yahoo Finance via yfinance 1.7.0",
+  "signal_date": "2026-11-27",
+  "week": "2026-11-30",
+  "calendar": "XNYS verified",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.0",
+    "exchange_calendars": "4.13.2"
+  },
+  "quotes_sha256": "77df0811a65c864d728027d24cea0a4cc6419b8307ede999c170f407a56d54eb",
+  "inputs_sha256": {
+    "experiments/weekly/2026-11-30/research/alpha55/config.json": "89750f7da0d0142d04184c53399e48357daf543f4e4a73fc0d4731e7adc52b64",
+    "experiments/weekly/2026-11-30/research/alpha55/universe.csv": "90d775bdff9f2cb4ca3f9e603a9abefa539603f4708ffa696631319112ccfb79",
+    "experiments/weekly/2026-11-23/selected.csv": "770e1d0c709451c0dc0818582d29316e8e67b828ebd983dbb42cf5450ff5e07c",
+    "scripts/select_alpha55_week.py": "05320ae46d12a5dc789486752af55476f42d904e5676155775e1715ea60e07b0",
+    "experiments/weekly/2026-11-09/research/data_coverage/run.py": "fda836d2c87b55cf5b27ccd09681570976bf8074b6616406c65c20303cf351bd",
+    "experiments/weekly/2026-11-09/research/strategy_comparison/run.py": "b6b51962131b0d20a9662a093b24fa88ff957279584be044ba746167bf0ee3d7",
+    "factorcode/data/factors.py": "549a224c94c6d1b39f7ac19db91c73bdb8aca2ad451ec558b378710652b85aa4"
+  },
+  "universe_basis": "Nov 6 archived S&P 500 pool; Nov 4 OKTA/KVUE update included. Official Nov 23 SN/AES change effective Dec 2, after this signal, so not applied.",
+  "securities": 503,
+  "eligible_securities": 500,
+  "eligible_companies": 497,
+  "removed": [
+    "AMD",
+    "CRWD",
+    "HAS"
+  ]
+}

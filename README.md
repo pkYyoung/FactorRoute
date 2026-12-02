@@ -6,8 +6,8 @@
 
 ## 本周更新与团队入口
 
-- [最新归档研究：2026-11-16](experiments/weekly/2026-11-16/report.md)：沿用 Alpha 55，10 家等权；保留 8 家、新进 2 家。
-- [最新归档选股名单](experiments/weekly/2026-11-16/selected.csv)：2026-11-13 收盘信号，包含评分、排名和变动状态。
+- [最新归档研究：2026-11-30](experiments/weekly/2026-11-30/report.md)：沿用 Alpha 55，10 家等权；保留 7 家，新进 CDW、AIZ、ROP，移出 AMD、CRWD、HAS。
+- [最新归档选股名单](experiments/weekly/2026-11-30/selected.csv)：2026-11-27 收盘信号，包含评分、排名和变动状态；2026-12-02 补录，实际成交另行记录。
 - [每周研究索引与操作流程](experiments/weekly/README.md)：参数、报告和精选结果按周归档，共用代码不按周复制。
 - [数据源审计](docs/yfinance-audit.md)：已验证能力、价格口径及限制。
 

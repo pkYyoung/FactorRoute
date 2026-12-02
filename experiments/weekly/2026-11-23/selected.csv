@@ -1,0 +1,11 @@
+date,code,company,sector,score,rank,target_weight,status
+2026-11-20,CRL,Charles River Laboratories,health_care,1.8626802789319807,1,0.1,retained
+2026-11-20,CRWD,CrowdStrike,information_technology,1.7909770240465348,2,0.1,added
+2026-11-20,OKTA,Okta,information_technology,1.6863142741075767,3,0.1,retained
+2026-11-20,MRNA,Moderna,health_care,1.5677799535583856,4,0.1,retained
+2026-11-20,SWK,Stanley Black & Decker,industrials,1.5243323630232146,5,0.1,added
+2026-11-20,AMD,Advanced Micro Devices,information_technology,1.5114166385266337,6,0.1,added
+2026-11-20,RVTY,Revvity,health_care,1.4662218882222835,7,0.1,retained
+2026-11-20,HAS,Hasbro,consumer_discretionary,1.3811391137979,10,0.1,retained
+2026-11-20,TGT,Target Corporation,consumer_staples,1.3298259356440874,13,0.1,added
+2026-11-20,BBY,Best Buy,consumer_discretionary,1.2747003060805844,15,0.1,added
