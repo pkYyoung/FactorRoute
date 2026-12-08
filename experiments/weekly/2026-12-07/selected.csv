@@ -1,0 +1,11 @@
+date,code,company,sector,score,rank,target_weight,status
+2026-12-04,SN,"SharkNinja, Inc.",consumer_discretionary,2.084786214524727,1,0.1,added
+2026-12-04,CRL,Charles River Laboratories,health_care,1.973098628393244,2,0.1,retained
+2026-12-04,OKTA,Okta,information_technology,1.7122000665718917,4,0.1,retained
+2026-12-04,CRWD,CrowdStrike,information_technology,1.5914659656879357,5,0.1,added
+2026-12-04,MRNA,Moderna,health_care,1.5604147787412568,6,0.1,retained
+2026-12-04,PANW,Palo Alto Networks,information_technology,1.5164574480772928,7,0.1,added
+2026-12-04,TGT,Target Corporation,consumer_staples,1.383684983560951,10,0.1,retained
+2026-12-04,BBY,Best Buy,consumer_discretionary,1.3417928207920982,11,0.1,retained
+2026-12-04,RVTY,Revvity,health_care,1.309272921109579,13,0.1,retained
+2026-12-04,CPAY,Corpay,financials,1.263621004579208,15,0.1,added

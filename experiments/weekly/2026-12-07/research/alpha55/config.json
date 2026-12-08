@@ -1,0 +1,17 @@
+{
+  "week": "2026-12-07",
+  "signal_date": "2026-12-04",
+  "reported_on": "2026-12-08",
+  "download_start": "2025-07-01",
+  "universe": "experiments/weekly/2026-12-07/research/alpha55/universe.csv",
+  "universe_basis": "Nov 30 archived S&P 500 pool updated for SN/AES replacement effective Dec 2 and RKT/TECH replacement effective Dec 4, 2026. Dec 4 quarterly announcement effective Dec 21 is not applied.",
+  "previous_selection": "experiments/weekly/2026-11-30/selected.csv",
+  "weights": {
+    "RSTR": 0.2,
+    "HALPHA": 0.55,
+    "RESIDUAL_VOL": -0.15,
+    "HBETA": -0.05,
+    "PEER21": 0.05
+  },
+  "output": "outputs/weekly/2026-12-07/alpha55-verified"
+}

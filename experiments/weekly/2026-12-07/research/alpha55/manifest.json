@@ -1,0 +1,32 @@
+{
+  "computed_utc": "2026-12-08T13:11:51.572882+00:00",
+  "source": "Yahoo Finance via yfinance 1.7.0",
+  "signal_date": "2026-12-04",
+  "week": "2026-12-07",
+  "calendar": "XNYS verified",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.0",
+    "exchange_calendars": "4.13.2"
+  },
+  "quotes_sha256": "470b6de33d35e017b2412a228298e1ab5be6f84550e1e2882082f8c2106cb8f9",
+  "inputs_sha256": {
+    "experiments/weekly/2026-12-07/research/alpha55/config.json": "3814126fbb603c92dbbd20fc40bf1d747c159f22b9ed30b9ceb436d5e3e01af0",
+    "experiments/weekly/2026-12-07/research/alpha55/universe.csv": "8d9bc9b8e17a51ae4428fab6b373c6492acbe6d7f372bce60367dbac8987149b",
+    "experiments/weekly/2026-11-30/selected.csv": "d0050bd46616694ad6c2b34931c98bfce9f7bd6e7a13376a12bd6f5d5d9a5ad8",
+    "scripts/select_alpha55_week.py": "05320ae46d12a5dc789486752af55476f42d904e5676155775e1715ea60e07b0",
+    "experiments/weekly/2026-11-09/research/data_coverage/run.py": "fda836d2c87b55cf5b27ccd09681570976bf8074b6616406c65c20303cf351bd",
+    "experiments/weekly/2026-11-09/research/strategy_comparison/run.py": "b6b51962131b0d20a9662a093b24fa88ff957279584be044ba746167bf0ee3d7",
+    "factorcode/data/factors.py": "549a224c94c6d1b39f7ac19db91c73bdb8aca2ad451ec558b378710652b85aa4"
+  },
+  "universe_basis": "Nov 30 archived S&P 500 pool updated for SN/AES replacement effective Dec 2 and RKT/TECH replacement effective Dec 4, 2026. Dec 4 quarterly announcement effective Dec 21 is not applied.",
+  "securities": 503,
+  "eligible_securities": 500,
+  "eligible_companies": 497,
+  "removed": [
+    "AIZ",
+    "CDW",
+    "ROP",
+    "SWK"
+  ]
+}
