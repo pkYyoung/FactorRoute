@@ -1,0 +1,11 @@
+date,code,company,sector,score,rank,target_weight,status
+2026-12-11,SN,"SharkNinja, Inc.",consumer_discretionary,2.1156714531443543,1,0.1,retained
+2026-12-11,BIIB,Biogen,health_care,1.856808444772592,2,0.1,added
+2026-12-11,OKTA,Okta,information_technology,1.765503394540024,3,0.1,retained
+2026-12-11,PANW,Palo Alto Networks,information_technology,1.6801149416428212,4,0.1,retained
+2026-12-11,CRL,Charles River Laboratories,health_care,1.6359099276260094,5,0.1,retained
+2026-12-11,MRNA,Moderna,health_care,1.6319158456493636,6,0.1,retained
+2026-12-11,HAS,Hasbro,consumer_discretionary,1.3417860408510476,9,0.1,added
+2026-12-11,CRWD,CrowdStrike,information_technology,1.2449236750273545,11,0.1,retained
+2026-12-11,CBOE,Cboe Global Markets,financials,1.2432076499318225,12,0.1,added
+2026-12-11,ABNB,Airbnb,consumer_discretionary,1.17051538537621,15,0.1,added

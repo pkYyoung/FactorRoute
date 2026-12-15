@@ -6,8 +6,8 @@
 
 ## 本周更新与团队入口
 
-- [最新归档研究：2026-12-07](experiments/weekly/2026-12-07/report.md)：沿用 Alpha 55，10 家等权；保留 6 家，新进 SN、CRWD、PANW、CPAY，移出 AIZ、CDW、ROP、SWK。
-- [最新归档选股名单](experiments/weekly/2026-12-07/selected.csv)：2026-12-04 收盘信号，包含评分、排名和变动状态；2026-12-08 补录，实际成交另行记录。
+- [最新归档研究 · 2026-12-14](experiments/weekly/2026-12-14/report.md) 沿用 Alpha 55，保留 6 家，新进 BIIB、HAS、CBOE、ABNB，移出 BBY、CPAY、RVTY、TGT。
+- [最新归档选股名单](experiments/weekly/2026-12-14/selected.csv) 使用 2026-12-11 收盘信号，含评分、排名、目标权重与变动状态。
 - [每周研究索引与操作流程](experiments/weekly/README.md)：参数、报告和精选结果按周归档，共用代码不按周复制。
 - [数据源审计](docs/yfinance-audit.md)：已验证能力、价格口径及限制。
 

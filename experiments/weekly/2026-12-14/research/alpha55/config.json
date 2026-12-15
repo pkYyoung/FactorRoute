@@ -1,0 +1,17 @@
+{
+  "week": "2026-12-14",
+  "signal_date": "2026-12-11",
+  "reported_on": "2026-12-15",
+  "download_start": "2025-07-01",
+  "universe": "experiments/weekly/2026-12-07/research/alpha55/universe.csv",
+  "universe_basis": "Dec 7 archived pool carried forward. Dec 21 quarterly changes are effective after the signal.",
+  "previous_selection": "experiments/weekly/2026-12-07/selected.csv",
+  "weights": {
+    "RSTR": 0.2,
+    "HALPHA": 0.55,
+    "RESIDUAL_VOL": -0.15,
+    "HBETA": -0.05,
+    "PEER21": 0.05
+  },
+  "output": "outputs/weekly/2026-12-14/alpha55-verified"
+}

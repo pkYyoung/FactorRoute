@@ -1,0 +1,32 @@
+{
+  "computed_utc": "2026-12-15T06:27:17.046171+00:00",
+  "source": "Yahoo Finance via yfinance 1.7.0",
+  "signal_date": "2026-12-11",
+  "week": "2026-12-14",
+  "calendar": "XNYS verified",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.0",
+    "exchange_calendars": "4.13.2"
+  },
+  "quotes_sha256": "23b59f17eb24f95d591995f66ebf56a1ddd5e317b0ed145886a08862ab009f22",
+  "inputs_sha256": {
+    "experiments/weekly/2026-12-14/research/alpha55/config.json": "95debe6100a64381e145458662777c9405216c8e244643c602ed0f6e6322ea5e",
+    "experiments/weekly/2026-12-07/research/alpha55/universe.csv": "8d9bc9b8e17a51ae4428fab6b373c6492acbe6d7f372bce60367dbac8987149b",
+    "experiments/weekly/2026-12-07/selected.csv": "3e750dad4ca7d6eb99983834af204c1ff41525a4e59112d57497ff0073e2d702",
+    "scripts/select_alpha55_week.py": "05320ae46d12a5dc789486752af55476f42d904e5676155775e1715ea60e07b0",
+    "experiments/weekly/2026-11-09/research/data_coverage/run.py": "fda836d2c87b55cf5b27ccd09681570976bf8074b6616406c65c20303cf351bd",
+    "experiments/weekly/2026-11-09/research/strategy_comparison/run.py": "b6b51962131b0d20a9662a093b24fa88ff957279584be044ba746167bf0ee3d7",
+    "factorcode/data/factors.py": "549a224c94c6d1b39f7ac19db91c73bdb8aca2ad451ec558b378710652b85aa4"
+  },
+  "universe_basis": "Dec 7 archived pool carried forward. Dec 21 quarterly changes are effective after the signal.",
+  "securities": 503,
+  "eligible_securities": 500,
+  "eligible_companies": 497,
+  "removed": [
+    "BBY",
+    "CPAY",
+    "RVTY",
+    "TGT"
+  ]
+}
